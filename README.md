@@ -68,3 +68,14 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+🔎 What This Demonstrates
+
+constructor → runs first, initializes state.
+
+componentDidMount() → runs once after initial render (good for API calls, subscriptions).
+
+componentDidUpdate(prevProps, prevState) → runs every time state/props change.
+
+componentWillUnmount() → runs right before component is destroyed (cleanup code).
+
+shouldComponentUpdate(nextProps, nextState) → lets you decide if React should re-render (optimization).
